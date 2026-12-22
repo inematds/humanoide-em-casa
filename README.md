@@ -1,0 +1,46 @@
+# Régua do Humanoide
+
+[![Régua do Humanoide](guia/assets/banner.jpg)](https://inematds.github.io/humanoide-em-casa/guia/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## O que é
+
+Você quer saber quando um robô poderá dobrar a roupa na sua casa. A Régua do Humanoide reúne oito casos e mostra como cada tarefa foi demonstrada, qual ajuda humana foi declarada e se existe preço público. Abra a tabela e leve as oito perguntas para o próximo vídeo que você assistir. Basta um navegador.
+
+## Guia de uso
+
+- [Trilha](https://inematds.github.io/humanoide-em-casa/guia/)
+- [Tabela, gráfico e oito perguntas](https://inematds.github.io/humanoide-em-casa/guia/regua.html)
+- [Playbook](PLAYBOOK.md)
+- Kit local neste repositório.
+
+## Base da régua
+
+Cada linha de [dados/humanoides.csv](dados/humanoides.csv) traz uma fonte e indica a aplicação, a tarefa, a demonstração presencial, o que se sabe sobre a edição, a forma de controle, a oferta e o preço encontrado. O gráfico conta casos desta seleção. A conferência das fontes ocorreu em 22/12/2026. Os preços são de versões e modalidades diferentes. “Não encontrado” descreve as fontes consultadas na data.
+
+## Instalação técnica
+
+Python 3.10 ou superior, somente biblioteca padrão. Conferido nesta máquina com Python 3.12.3 no Linux em 22/12/2026. A geração é local e gratuita.
+
+```sh
+python3 -m unittest -v
+python3 gerar.py
+```
+
+Os três testes cobrem a base, as contagens e o gráfico, as oito perguntas, texto com marcas de HTML, URLs inválidas e linhas duplicadas. Abra `guia/regua.html` no navegador. A saída do kit é em português. Para usar outros caminhos, rode `python3 gerar.py --help`.
+
+## O processo, do início ao fim
+
+1. 🧠 Consulte as fontes nas colunas `evidencia` e `oferta` e registre as informações em `dados/humanoides.csv`.
+2. ⚙️ Valide e gere a página com `python3 gerar.py`. A saída informa a contagem e o caminho.
+3. ⚙️ Rode `python3 -m unittest -v` para conferir a leitura e a montagem.
+4. 🧠 Abra `guia/regua.html`, confira o gráfico e a tabela. Use as oito perguntas ao assistir a um vídeo.
+
+## Self-learning
+
+Para cada novo caso, registre a versão e o ambiente da tarefa. Quando a fonte omitir cortes ou intervenções, conserve a informação como pendente.
+
+## Lessons
+
+Separe modo de controle, formato da demonstração e estágio comercial. Eles podem mudar de um ensaio para outro no mesmo robô.
