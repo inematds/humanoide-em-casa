@@ -11,6 +11,7 @@ Você quer saber quando um robô poderá dobrar a roupa na sua casa. A Régua do
 ## Guia de uso
 
 - [Trilha](https://inematds.github.io/humanoide-em-casa/guia/)
+- 🎬 Vídeo: https://www.youtube.com/watch?v=_wnRA-iteHk (Short, 47 s)
 - [Tabela, gráfico e oito perguntas](https://inematds.github.io/humanoide-em-casa/guia/regua.html)
 - [Playbook](PLAYBOOK.md)
 - Kit local neste repositório.

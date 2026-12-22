@@ -11,6 +11,7 @@ Quieres saber cuándo podrá un robot doblar la ropa en tu casa. La Régua do Hu
 ## Guía de uso
 
 - [Recorrido](https://inematds.github.io/humanoide-em-casa/guia/es/)
+- 🎬 Video: https://www.youtube.com/watch?v=_wnRA-iteHk (Short, 47 s, en portugués)
 - [Tabla, gráfico y ocho preguntas en portugués](https://inematds.github.io/humanoide-em-casa/guia/regua.html)
 - [Playbook](PLAYBOOK.es.md)
 - Kit local en este repositorio.
