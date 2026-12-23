@@ -12,6 +12,7 @@ You want to know when a robot will be able to fold laundry in your home. Régua 
 
 - [Learning path](https://inematds.github.io/humanoide-em-casa/guia/en/)
 - 🎬 Video: https://www.youtube.com/watch?v=_wnRA-iteHk (Short, 47 s, in Portuguese)
+- 🎬 Video: https://www.youtube.com/watch?v=0gyZfq7FDUQ (Short, 44 s, in Portuguese)
 - [Table, chart, and eight questions (in Portuguese)](https://inematds.github.io/humanoide-em-casa/guia/regua.html)
 - [Playbook](PLAYBOOK.en.md)
 - Local kit in this repository.
