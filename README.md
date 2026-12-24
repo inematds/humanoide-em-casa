@@ -22,6 +22,22 @@ Você quer saber quando um robô poderá dobrar a roupa na sua casa. A Régua do
 
 Cada linha de [dados/humanoides.csv](dados/humanoides.csv) traz uma fonte e indica a aplicação, a tarefa, a demonstração presencial, o que se sabe sobre a edição, a forma de controle, a oferta e o preço encontrado. O gráfico conta casos desta seleção. A conferência das fontes ocorreu em 22/12/2026. Os preços são de versões e modalidades diferentes. “Não encontrado” descreve as fontes consultadas na data.
 
+## O que vem no kit
+
+Este kit serve para você avaliar quanto falta para um humanoide dobrar a roupa na sua casa, conferindo tarefa, controle, ambiente, repetição e oferta em vez de confiar só no vídeo. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Base com oito casos de robôs](dados/humanoides.csv)**: reúne tarefa, controle, preço achado e disponibilidade de cada robô, com link da fonte, conferidos em 22/12/2026.
+- **[Oito perguntas para conferir um vídeo](gerar.py)**: mostra o que checar na demonstração: cortes, tempo real, operador, preparo do ambiente, tentativas e repetição.
+- **[Gerador da página da régua](gerar.py)**: lê a base e monta uma página em português com a tabela, as perguntas e um gráfico de casos por contexto.
+- **[Conferência da base](gerar.py)**: recusa campo obrigatório vazio, robô repetido e link que não seja HTTPS (endereço seguro), e avisa qual é o erro.
+
+**O que vem junto**
+
+- **[Playbook para montar do zero](PLAYBOOK.md)**: explica como refazer a régua em outra pasta e atualizar os casos, com um pedido pronto para a sua IA.
+- **[Três testes automáticos](test_gerar.py)**: confere se a página sai com oito casos e oito perguntas e se link inválido ou robô repetido é recusado.
+
 ## Instalação técnica
 
 Python 3.10 ou superior, somente biblioteca padrão. Conferido nesta máquina com Python 3.12.3 no Linux em 22/12/2026. A geração é local e gratuita.

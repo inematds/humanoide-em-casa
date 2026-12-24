@@ -22,6 +22,22 @@ You want to know when a robot will be able to fold laundry in your home. Régua 
 
 Each row in [dados/humanoides.csv](dados/humanoides.csv) lists a source and records the application, the task, the in-person demonstration, what is known about editing, the control method, the commercial offer, and any price found. The chart counts cases in this selection. The sources were checked on December 22, 2026. Prices apply to different versions and offer types. “Não encontrado” refers to the sources checked on that date.
 
+## What’s in the kit
+
+This kit helps you assess how close humanoid robots are to folding laundry in your home. Use it to check the task, how the robot was controlled, the setting, whether the robot repeated the task, and what’s on offer. Here’s what you get:
+
+**Main components**
+
+- **[Dataset with eight robot cases](dados/humanoides.csv)**: lists the task, how the robot was controlled, any price found, and availability for each robot, with source links and information checked on December 22, 2026.
+- **[Eight questions to help you evaluate a video](gerar.py)**: shows what to check in the demonstration, including cuts, whether it runs in real time, operator involvement, how the setting was prepared, how many attempts were made, and whether the robot repeated the task.
+- **[Scorecard page generator](gerar.py)**: reads the dataset and builds a Portuguese-language page with the table, the eight questions, and a chart showing how many cases fall into each setting.
+- **[Dataset validation](gerar.py)**: rejects blank required fields, duplicate robot entries, and links that don’t use HTTPS, and tells you what went wrong.
+
+**Also included**
+
+- **[Playbook for building from scratch](PLAYBOOK.en.md)**: explains how to rebuild the scorecard in another folder and update the cases, with a ready-to-use prompt for your AI assistant.
+- **[Three automated tests](test_gerar.py)**: check that the generated page contains eight cases and eight questions and that validation rejects invalid links and duplicate robot entries.
+
 ## Technical setup
 
 Python 3.10 or later is required, using only the standard library. Verified on this machine with Python 3.12.3 on Linux on December 22, 2026. The page is generated locally at no cost.

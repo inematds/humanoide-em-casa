@@ -22,6 +22,22 @@ Quieres saber cuándo podrá un robot doblar la ropa en tu casa. La Régua do Hu
 
 Cada fila de [dados/humanoides.csv](dados/humanoides.csv) incluye una fuente e indica la aplicación, la tarea, la demostración presencial, lo que se sabe sobre la edición, el modo de control, la oferta y el precio encontrado. El gráfico muestra el recuento de casos de esta selección. Las fuentes se verificaron el 22/12/2026. Los precios corresponden a distintas versiones y modalidades. “Não encontrado” describe lo que se pudo determinar a partir de las fuentes consultadas en esa fecha.
 
+## Qué incluye el kit
+
+Este kit te ayuda a evaluar cuánto falta para que un humanoide pueda doblar la ropa en tu casa. Además de mirar el video, puedes revisar la tarea, el modo de control, el entorno, si el robot repite la tarea y qué se ofrece. Para eso, recibes lo siguiente:
+
+**Los componentes principales**
+
+- **[Base de datos con ocho casos de robots](dados/humanoides.csv)**: reúne la tarea, el modo de control, el precio encontrado y la disponibilidad de cada robot, con un enlace a la fuente. Los datos se revisaron el 22/12/2026.
+- **[Ocho preguntas para revisar un video](gerar.py)**: te indica en qué fijarte durante la demostración, desde los cortes y el tiempo real hasta quién controla el robot, cómo se preparó el entorno, cuántos intentos hubo y si el robot puede repetir la tarea.
+- **[Generador de la página de la Régua do Humanoide](gerar.py)**: usa la base de datos para generar una página en portugués con la tabla, las preguntas y un gráfico que muestra cuántos casos hay en cada contexto.
+- **[Validación de la base de datos](gerar.py)**: rechaza los campos obligatorios vacíos, los robots duplicados y los enlaces que no usan HTTPS (una conexión segura), e indica cuál es el error.
+
+**Qué más incluye**
+
+- **[Playbook para montar el kit desde cero](PLAYBOOK.es.md)**: te explica cómo volver a montar la Régua do Humanoide en otra carpeta y actualizar los casos, con una instrucción lista para copiar en tu herramienta de IA.
+- **[Tres pruebas automáticas](test_gerar.py)**: verifican que la página se genere con ocho casos y ocho preguntas y que se rechacen los enlaces inválidos y los robots duplicados.
+
 ## Instalación técnica
 
 Python 3.10 o superior, solo con la biblioteca estándar. Se verificó en este equipo con Python 3.12.3 en Linux el 22/12/2026. La generación es local y gratuita.
