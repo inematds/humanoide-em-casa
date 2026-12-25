@@ -22,6 +22,13 @@ You want to know when a robot will be able to fold laundry in your home. Régua 
 
 Each row in [dados/humanoides.csv](dados/humanoides.csv) lists a source and records the application, the task, the in-person demonstration, what is known about editing, the control method, the commercial offer, and any price found. The chart counts cases in this selection. The sources were checked on December 22, 2026. Prices apply to different versions and offer types. “Não encontrado” refers to the sources checked on that date.
 
+## How much it costs
+
+Nothing: the guide, the table, and the kit are free and open in your browser, with no usage fees. AI is optional: if you want help comparing the cases, you paste the ready-made prompt into the assistant you already use, and your plan's limit applies. The kit doesn't include a robot.
+
+- **🧠 AI:** Optional. It reads the repository, compares the cases, and puts together a list for you to fill in. It can also help you change the kit. Uses your plan's limit.
+- **⚙️ Software, no AI:** The browser opens the table, the chart, and the eight questions. Python checks the dataset, builds the page, and runs the tests on your computer, without using any AI.
+
 ## What’s in the kit
 
 This kit helps you assess how close humanoid robots are to folding laundry in your home. Use it to check the task, how the robot was controlled, the setting, whether the robot repeated the task, and what’s on offer. Here’s what you get:

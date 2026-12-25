@@ -22,6 +22,13 @@ Quieres saber cuándo podrá un robot doblar la ropa en tu casa. La Régua do Hu
 
 Cada fila de [dados/humanoides.csv](dados/humanoides.csv) incluye una fuente e indica la aplicación, la tarea, la demostración presencial, lo que se sabe sobre la edición, el modo de control, la oferta y el precio encontrado. El gráfico muestra el recuento de casos de esta selección. Las fuentes se verificaron el 22/12/2026. Los precios corresponden a distintas versiones y modalidades. “Não encontrado” describe lo que se pudo determinar a partir de las fuentes consultadas en esa fecha.
 
+## Cuánto cuesta
+
+Nada: la guía, la tabla y el kit son gratuitos y se abren en el navegador, sin cobro por uso. La IA es opcional: si quieres ayuda para comparar los casos, pegas la solicitud lista en el asistente que ya usas, y aplica el límite de tu plan. El kit no incluye robot.
+
+- **🧠 IA:** Opcional. Lee el repositorio, compara los casos y arma una lista para que la completes. También puede ayudarte a cambiar el kit. Consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** El navegador abre la tabla, el gráfico y las ocho preguntas. Python revisa la base, genera la página y ejecuta las pruebas en tu computadora, sin gastar IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a evaluar cuánto falta para que un humanoide pueda doblar la ropa en tu casa. Además de mirar el video, puedes revisar la tarea, el modo de control, el entorno, si el robot repite la tarea y qué se ofrece. Para eso, recibes lo siguiente:

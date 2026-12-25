@@ -22,6 +22,13 @@ Você quer saber quando um robô poderá dobrar a roupa na sua casa. A Régua do
 
 Cada linha de [dados/humanoides.csv](dados/humanoides.csv) traz uma fonte e indica a aplicação, a tarefa, a demonstração presencial, o que se sabe sobre a edição, a forma de controle, a oferta e o preço encontrado. O gráfico conta casos desta seleção. A conferência das fontes ocorreu em 22/12/2026. Os preços são de versões e modalidades diferentes. “Não encontrado” descreve as fontes consultadas na data.
 
+## Quanto custa
+
+Nada: o guia, a tabela e o kit são gratuitos e abrem no navegador, sem cobrança por uso. A IA é opcional: se quiser ajuda para comparar os casos, você cola o pedido pronto no assistente que já usa, e vale o limite do seu plano. O kit não inclui robô.
+
+- **🧠 IA:** Opcional. Lê o repositório, compara os casos e monta uma lista para você preencher. Também pode ajudar a mudar o kit. Gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O navegador abre a tabela, o gráfico e as oito perguntas. O Python confere a base, gera a página e roda os testes no seu computador, sem gastar IA.
+
 ## O que vem no kit
 
 Este kit serve para você avaliar quanto falta para um humanoide dobrar a roupa na sua casa, conferindo tarefa, controle, ambiente, repetição e oferta em vez de confiar só no vídeo. Para isso, você recebe:
